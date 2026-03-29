@@ -14,3 +14,7 @@ and then
 `planck part1.cljs`
 
 etc.
+
+## Solutions
+
+Solutions are organized by day (e.g. `day1/`, `day2/`), each containing `part1.cljs` and `part2.cljs`.
