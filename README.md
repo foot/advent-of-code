@@ -1,12 +1,21 @@
 # advent-of-code
-http://adventofcode.com/
 
-Learning some more cljs! This is coded up using some of [planck](https://github.com/mfikes/planck)'s libs so you need that:
+Solutions for [Advent of Code](http://adventofcode.com/) puzzles.
 
-`brew install planck`
+## Setup
 
-and then 
+This is coded up using [ClojureScript](https://clojurescript.org/) with [planck](https://github.com/mfikes/planck). Install planck via Homebrew:
 
-`planck part1.cljs`
+```sh
+brew install planck
+```
 
-etc.
+## Running
+
+Run a solution with:
+
+```sh
+planck part1.cljs
+```
+
+Swap `part1` for `part2` where applicable.
